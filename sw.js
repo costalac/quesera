@@ -1,7 +1,7 @@
 // Guarda la app en el celular para que abra rápido y aunque se caiga la señal.
 // Al construir la app (npm run build) se llenan ARCHIVOS y la versión de CACHE.
-const CACHE = 'quesera-9d8d046f37';
-const ARCHIVOS = ["./","./assets/cormorant-garamond-latin-700-normal-DajfzrDU.woff2","./assets/index-C0axhMEz.js","./assets/index-Cz3c5Rmr.css","./assets/inter-latin-wght-normal-B-_oQOMI.woff2","./icon.svg","./manifest.webmanifest"];
+const CACHE = 'quesera-25745eed8f';
+const ARCHIVOS = ["./","./assets/cormorant-garamond-latin-700-normal-DajfzrDU.woff2","./assets/index-BKNzLZAa.js","./assets/index-Cz3c5Rmr.css","./assets/inter-latin-wght-normal-B-_oQOMI.woff2","./assets/jspdf.es.min-CWS_8ezb.js","./icon.svg","./logo-comprobante.png","./manifest.webmanifest"];
 const ESPERA_RED = 4000; // con señal mala, a los 4 s abre lo guardado
 const IGUAL = { ignoreVary: true }; // la página pide los archivos con otros encabezados que al guardarlos
 
