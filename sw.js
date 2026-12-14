@@ -1,5 +1,5 @@
 // Guarda la app en el celular para que abra rápido y aunque se caiga la señal.
-const CACHE = 'quesera-v1';
+const CACHE = 'quesera-v2';
 
 self.addEventListener('install', () => self.skipWaiting());
 self.addEventListener('activate', (e) => e.waitUntil(self.clients.claim()));
